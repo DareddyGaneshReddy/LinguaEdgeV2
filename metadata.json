@@ -1,0 +1,8 @@
+{
+  "name": "LinguaEdge",
+  "description": "An AI-powered immersive quiz platform featuring multimedia questions, real-time leaderboards, and personalized performance analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
